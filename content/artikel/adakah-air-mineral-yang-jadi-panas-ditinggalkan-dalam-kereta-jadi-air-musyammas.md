@@ -7,6 +7,7 @@ description: >
   Tak —kalau air mineral dalam botol plastik jadi panas sebab ditinggalkan dalam
   kereta, ia tidak termasuk air musyammas yang makruh digunakan menurut syarat
   fiqh tersebut.
+image: /images/uploads/persoalan.com-adakah-air-mineral-yang-jadi-panas-ditinggalkan-dalam-kereta-jadi-air-musyammas-mineral-water-bottle-in-sunlit-car.png
 ---
 Tak —kalau air mineral dalam botol plastik jadi panas sebab ditinggalkan dalam kereta, ia tidak termasuk air musyammas yang makruh digunakan menurut syarat fiqh tersebut.
 
