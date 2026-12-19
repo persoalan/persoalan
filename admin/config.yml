@@ -52,3 +52,6 @@ collections:
       - { label: "Paparkan dalam Menu Utama", name: "show_in_menu", widget: "boolean", default: false, required: false }
       - { label: "Susunan Menu", name: "menu_order", widget: "number", default: 10, value_type: "int", min: 1, required: false }
       - { label: "Kandungan", name: "body", widget: "markdown" }
+
+
+publish_mode: editorial_workflow
