@@ -1,0 +1,23 @@
+backend:
+  name: github
+  repo: persoalan/persoalan-editorial
+  branch: main
+
+publish_mode: editorial_workflow
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+locale: "ms"
+
+collections:
+  - name: "artikel"
+    label: "Artikel Editorial"
+    folder: "content/artikel"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Tajuk", name: "title", widget: "string" }
+      - { label: "Tarikh", name: "date", widget: "datetime" }
+      - { label: "Kategori", name: "category", widget: "select", options: ["Kesihatan", "Agama", "Teknologi", "Kewangan", "Pendidikan", "Kehidupan", "Biodata", "Sukan", "Pengetahuan Am"] }
+      - { label: "Ringkasan SEO", name: "description", widget: "text" }
+      - { label: "Gambar", name: "image", widget: "image", required: false }
+      - { label: "Kandungan", name: "body", widget: "markdown" }
